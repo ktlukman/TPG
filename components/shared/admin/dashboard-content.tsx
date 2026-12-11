@@ -1,6 +1,6 @@
 "use client";
 
-import { DollarSign, Users, Calendar, MapPin } from "lucide-react";
+import { IndianRupee, Users, Calendar, MapPin } from "lucide-react";
 
 import {
   Card,
@@ -29,8 +29,8 @@ export default function DashboardContent({ data }: any) {
       <div className="grid grid-cols-4 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <StatCard
           title="Total Revenue"
-          value={`$${data.metrics.totalRevenue}`}
-          icon={DollarSign}
+          value={`₹${data.metrics.totalRevenue}`}
+          icon={IndianRupee}
           trend="+12.5%"
           color="emerald"
         />
@@ -114,7 +114,7 @@ export default function DashboardContent({ data }: any) {
                       variant="secondary"
                       className="bg-emerald-500/10 text-emerald-400 border-emerald-500/20"
                     >
-                      ${booking.price}
+                      ₹{booking.price}
                     </Badge>
                   </div>
                 </div>

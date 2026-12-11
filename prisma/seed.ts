@@ -4,7 +4,7 @@ import prisma from "@/lib/prisma";
 async function main() {
   await authClient.signUp.email(
     {
-      email: "admin@footbookr.com",
+      email: "ktlukman@gmail.com",
       password: "admin123",
       name: "admin",
     },
@@ -12,7 +12,7 @@ async function main() {
       onSuccess: async () => {
         console.log(`Created user admin`);
         await prisma.user.update({
-          where: { email: "admin@footbookr.com" },
+          where: { email: "ktlukman@gmail.com" },
           data: { role: "admin" },
         });
       },

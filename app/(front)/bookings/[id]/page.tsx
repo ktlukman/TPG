@@ -180,9 +180,7 @@ export default async function BookingDetailsPage({
 
           <div className="flex justify-between items-center">
             <span className="text-zinc-400">Total Price</span>
-            <span className="text-2xl font-bold text-white">
-              ${booking.price}
-            </span>
+            <span className="text-2xl font-bold text-white">₹{booking.price}</span>
           </div>
         </CardContent>
 

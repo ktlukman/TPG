@@ -135,7 +135,7 @@ export default async function AdminBookingsPage({
 
                   <TableCell className="text-right">
                     <span className="font-mono text-sm font-medium text-white bg-zinc-800/50 px-2 py-1 rounded">
-                      ${booking.price}
+                      ₹{booking.price}
                     </span>
                   </TableCell>
 

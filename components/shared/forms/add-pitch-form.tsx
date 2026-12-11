@@ -30,6 +30,7 @@ import { toast } from "sonner";
 import { uploadToImageKit } from "@/lib/actions/upload.actions";
 import { createPitch } from "@/lib/actions/pitch.actions";
 import { useRouter } from "next/navigation";
+import { CURRENCY_SYMBOL } from "@/constants";
 
 type PitchFormValues = z.infer<typeof pitchFormSchema>;
 
@@ -171,7 +172,7 @@ export default function AddPitchForm() {
             render={({ field }) => (
               <FormItem>
                 <FormLabel className="text-zinc-300">
-                  Price per Hour ($)
+                  Price per Hour ({CURRENCY_SYMBOL})
                 </FormLabel>
                 <FormControl>
                   <Input

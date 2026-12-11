@@ -11,6 +11,8 @@ export const VENUE_AMENITIES = [
   { icon: Zap, label: "Floodlights" },
 ];
 
+export const CURRENCY_SYMBOL = "₹";
+
 export type ActionState = {
   success: boolean;
   message: string;

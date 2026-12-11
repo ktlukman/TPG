@@ -25,12 +25,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `Book ${pitch.name} | Footbookr`,
     description:
       pitch.description ||
-      `Book ${pitch.name} - ${pitch.type} pitch at $${pitch.pricePerHour}/hour. Reserve your slot now!`,
+      `Book ${pitch.name} - ${pitch.type} pitch at ₹${pitch.pricePerHour}/hour. Reserve your slot now!`,
     openGraph: {
       title: `Book ${pitch.name} | Footbookr`,
       description:
         pitch.description ||
-        `Book ${pitch.name} - ${pitch.type} pitch at $${pitch.pricePerHour}/hour.`,
+        `Book ${pitch.name} - ${pitch.type} pitch at ₹${pitch.pricePerHour}/hour.`,
       images: pitch.images?.[0] ? [pitch.images[0]] : [],
     },
   };

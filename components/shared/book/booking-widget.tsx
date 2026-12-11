@@ -14,8 +14,9 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { Calendar } from "@/components/ui/calendar";
 import { cn } from "@/lib/utils";
-import { TimeSlot } from "@/constants";
+import { TimeSlot, CURRENCY_SYMBOL } from "@/constants";
 import { toast } from "sonner";
+
 import {
   createBooking,
   getAvailableSlots,
@@ -116,7 +117,7 @@ export default function BookingWidget({
           <CardTitle className="flex justify-between items-center text-white">
             <span>Select Time</span>
             <span className="text-emerald-400 text-lg font-bold">
-              ${pricePerHour}
+              {CURRENCY_SYMBOL}{pricePerHour}
               <span className="text-sm text-zinc-500 font-normal">/hr</span>
             </span>
           </CardTitle>
@@ -203,7 +204,7 @@ export default function BookingWidget({
               <Separator className="bg-white/10" />
               <div className="flex justify-between text-lg font-bold">
                 <span className="text-white">Total</span>
-                <span className="text-emerald-400">${pricePerHour}</span>
+                <span className="text-emerald-400">{CURRENCY_SYMBOL}{pricePerHour}</span>
               </div>
 
               <Button

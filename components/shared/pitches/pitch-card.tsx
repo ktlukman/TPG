@@ -10,6 +10,7 @@ import {
   CardHeader,
 } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
+import { CURRENCY_SYMBOL } from "@/constants";
 
 export interface Pitch {
   id: string;
@@ -53,7 +54,7 @@ export default function PitchCard({ pitch }: PitchCardProps) {
           </div>
           <div className="text-right flex items-center gap-1">
             <h5 className="text-xl font-bold text-white">
-              ${pitch.pricePerHour}
+              {CURRENCY_SYMBOL}{pitch.pricePerHour}
             </h5>
             <span className="text-xs text-zinc-500">/ hour</span>
           </div>

@@ -8,7 +8,11 @@ const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 
 const prisma =
   globalForPrisma.prisma ||
-  new PrismaClient({ adapter }).$extends(withAccelerate());
+  new PrismaClient({
+    adapter,
+  }).$extends(
+    process.env.ACCELERATE_URL ? withAccelerate() : (client: any) => client
+  );
 
 if (process.env.NODE_ENV !== "production") globalForPrisma.prisma = prisma;
 

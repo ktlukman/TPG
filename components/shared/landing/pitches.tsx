@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, Star } from "lucide-react";
 import Image from "next/image";
+import { CURRENCY_SYMBOL } from "@/constants";
 
 export default function Pitches() {
   return (
@@ -50,7 +51,7 @@ export default function Pitches() {
                     <p className="text-sm text-zinc-500">Downtown District</p>
                   </div>
                   <div className="text-right">
-                    <p className="text-lg font-bold text-white">$60</p>
+                    <p className="text-lg font-bold text-white">{CURRENCY_SYMBOL}60</p>
                     <p className="text-xs text-zinc-500">/ hour</p>
                   </div>
                 </div>

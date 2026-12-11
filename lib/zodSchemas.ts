@@ -14,7 +14,7 @@ export const signUpSchema = z.object({
 export const pitchFormSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
   type: z.string().min(1, "Please select a pitch type."),
-  pricePerHour: z.coerce.number().min(1, "Price must be at least $1."),
+  pricePerHour: z.coerce.number().min(1, "Price must be at least ₹1."),
   description: z
     .string()
     .min(10, "Description must be at least 10 characters."),
